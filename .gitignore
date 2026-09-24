@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Secrets
+config.json
+
+# Backups
+backups/
+
+# Logs
+*.log
+
+# Env
+.env

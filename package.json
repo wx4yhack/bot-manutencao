@@ -1,0 +1,14 @@
+{
+  "name": "bot-manutencao",
+  "version": "1.0.0",
+  "description": "Bot de manutenção para Discord - /manutencao, /aviso, Components v2 e status personalizados",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "wx4y",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.27.0"
+  }
+}
